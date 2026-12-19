@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Enemy Class Colors
+## Notes: Colors enemy player nameplate health bars by class. Nothing else.
+## Version: 1.0
+## IconTexture: Interface\Icons\Ability_DualWield
+EnemyClassColors.lua
