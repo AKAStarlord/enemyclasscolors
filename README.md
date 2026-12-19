@@ -6,10 +6,11 @@ That's all it does. Friendly players, NPCs, nameplate size, text and textures ar
 
 ## Install
 
-1. Download this repo (**Code → Download ZIP**) and extract it.
-2. Rename the extracted folder from `enemyclasscolors-main` to **`EnemyClassColors`**. WoW only loads it if the folder name matches the `.toc` file.
-3. Move that folder into your `Interface/AddOns/` directory.
-4. Restart the game.
+1. Download `EnemyClassColors-<version>.zip` from the [latest release](https://github.com/AKAStarlord/enemyclasscolors/releases/latest).
+2. Extract it into your `Interface/AddOns/` directory. You should end up with `Interface/AddOns/EnemyClassColors/`.
+3. Restart the game.
+
+Use the release zip rather than **Code → Download ZIP**. GitHub's download extracts to a folder named `enemyclasscolors-main`, and WoW won't load the addon until that folder is renamed to `EnemyClassColors`.
 
 ## Requirements
 
